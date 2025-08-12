@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Business Lounge Cafe — Menu</title>
+  <meta name="description" content="Coffee, desserts, and hookah. Open 7:30 PM–2:00 AM. Anwar May Street — Beside H&P Burger." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <nav class="nav">
+    <a href="#drinks">Drinks</a>
+    <a href="#desserts">Desserts</a>
+    <a href="#hookah">Hookah</a>
+    <a href="#about">About</a>
+    <a href="#location">Location</a>
+    <a href="#instagram">Instagram</a>
+  </nav>
+
+  <header class="wrap header">
+    <h1>Business Lounge Cafe</h1>
+    <p class="tag">Coffee • Desserts • Hookah</p>
+    <p class="hours">Open 7:30 PM – 2:00 AM</p>
+  </header>
+
+  <main class="wrap">
+    <!-- Drinks -->
+    <section id="drinks" class="section">
+      <h2>Drinks</h2>
+      <img src="images/drinks.jpg" alt="Drinks" loading="lazy" />
+      <ul class="menu">
+        <li><span>Espresso</span><b>$2.5</b></li>
+        <li><span>Latte</span><b>$3.5</b></li>
+        <li><span>Iced Coffee</span><b>$3.0</b></li>
+      </ul>
+    </section>
+
+    <!-- Desserts -->
+    <section id="desserts" class="section">
+      <h2>Desserts</h2>
+      <img src="images/desserts.jpg" alt="Desserts" loading="lazy" />
+      <ul class="menu">
+        <li><span>Cheesecake</span><b>$4.5</b></li>
+        <li><span>Chocolate Cake</span><b>$4.0</b></li>
+        <li><span>Tiramisu</span><b>$4.5</b></li>
+      </ul>
+    </section>
+
+    <!-- Hookah -->
+    <section id="hookah" class="section">
+      <h2>Hookah</h2>
+      <img src="images/hookah.jpg" alt="Hookah" loading="lazy" />
+      <ul class="menu">
+        <li><span>Double Apple</span><b>$10</b></li>
+        <li><span>Mint</span><b>$10</b></li>
+        <li><span>Grape</span><b>$10</b></li>
+      </ul>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        Welcome to Business Lounge Cafe — your cozy spot for specialty coffee,
+        fresh desserts, and premium hookah. We focus on quality ingredients and a relaxed vibe.
+      </p>
+      <p class="meta">Anwar May Street — Beside H&amp;P Burger</p>
+    </section>
+
+    <!-- Location -->
+    <section id="location" class="section">
+      <h2>Location</h2>
+      <p><a class="btn" target="_blank" rel="noopener"
+        href="https://maps.app.goo.gl/">Open in Google Maps</a></p>
+      <p>Phone: <a href="tel:+9647507300071">+964 750 730 0071</a></p>
+      <p>WhatsApp: <a target="_blank" rel="noopener"
+        href="https://wa.me/9647507300071?text=Hi%20Business%20Lounge%20Cafe%2C%20I%27d%20like%20to%20reserve%20a%20table.">
+        Message us</a></p>
+    </section>
+
+    <!-- Instagram -->
+    <section id="instagram" class="section">
+      <h2>Instagram</h2>
+      <p><a class="btn" target="_blank" rel="noopener"
+        href="https://instagram.com/">Follow on Instagram</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year"></span> Business Lounge Cafe</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
